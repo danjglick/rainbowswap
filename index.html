@@ -1,0 +1,18 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Rainbow Swap</title>
+    <link rel="stylesheet" href="main.css"/>
+    <script src="main.js"></script>
+  </head>
+  <body onload="initialize()">
+    <canvas id="canvas"></canvas>
+    <div id="stats">
+      <div id="rainbowsRemaining"><span id="targetRainbowsDisplay">1</span> <span id="rainbowsLabel">rainbows</span> left <button class="arrow-btn" id="rainbowsDec" onclick="decrementRainbows()">◄</button><button class="arrow-btn" id="rainbowsInc" onclick="incrementRainbows()">►</button></div>
+      <div id="swapsRemaining"><span id="targetMovesDisplay">1</span> <span id="swapsLabel">swaps</span> left <button class="arrow-btn" id="swapsDec" onclick="decrementSwaps()">◄</button><button class="arrow-btn" id="swapsInc" onclick="incrementSwaps()">►</button></div>
+      <button id="resetBtn" onclick="resetLevel()">reset</button>
+      <div id="successMessage"></div>
+    </div>
+  </body>
+</html>
